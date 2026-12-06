@@ -1,0 +1,6 @@
+{
+  "name": "OpenClaw Supply",
+  "description": "Automated e-commerce supply chain management and fulfillment orchestration powered by OpenClaw workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
